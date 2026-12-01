@@ -627,6 +627,14 @@ const TREASURES = [
 		maxp: 14,
 		expiration :"2027-05-31",
 		type: TYPE.Partyrun
+	},{
+		id:74,
+		name: "모험가를 위한 크리스탈 탐험 모자",
+		amt:9,
+		minp: 7,
+		maxp: 14,
+		expiration :"2027-06-30",
+		type: TYPE.Limited
 	},
 	{
 		id: 201,
