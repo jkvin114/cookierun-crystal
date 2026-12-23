@@ -635,6 +635,14 @@ const TREASURES = [
 		maxp: 14,
 		expiration :"2027-06-30",
 		type: TYPE.Limited
+	},{
+		id:75,
+		name: "설원 마을의 크리스탈 스노우볼",
+		amt:7,
+		minp: 7,
+		maxp: 11,
+		expiration :"2027-12-31",
+		type: TYPE.Limited
 	},
 	{
 		id: 201,
