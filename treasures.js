@@ -643,6 +643,14 @@ const TREASURES = [
 		maxp: 11,
 		expiration :"2027-12-31",
 		type: TYPE.Limited
+	},{
+		id:76,
+		name: "크리스탈 별장식 미니트리",
+		amt:2,
+		minp: 12,
+		maxp: 25,
+		expiration :"2027-12-24",
+		type: TYPE.Limited
 	},
 	{
 		id: 201,
