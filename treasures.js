@@ -651,6 +651,22 @@ const TREASURES = [
 		maxp: 25,
 		expiration :"2027-12-24",
 		type: TYPE.Limited
+	},{
+		id:77,
+		name: "크리스탈 탐험가 부츠",
+		amt:9,
+		minp: 7,
+		maxp: 14,
+		expiration :"2027-07-31",
+		type: TYPE.Limited
+	},{
+		id:78,
+		name: "2027 크리스탈을 품은 붉은 양",
+		amt:1,
+		minp: 5,
+		maxp: 50,
+		expiration :"2027-12-31",
+		type: TYPE.Limited
 	},
 	{
 		id: 201,
